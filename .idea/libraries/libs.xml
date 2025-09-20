@@ -1,0 +1,21 @@
+<component name="libraryTable">
+  <library name="libs">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/libs/objenesis-3.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/assertj-core-3.27.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/mockito-core-5.19.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/junit-jupiter-api-5.13.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/mockito-junit-jupiter-5.19.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/byte-buddy-agent-1.17.7.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/junit-jupiter-params-5.13.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/junit-platform-commons-1.13.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/opentest4j-1.2.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/byte-buddy-1.17.7.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/mockito-inline-5.2.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/apiguardian-api-1.1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/objenesis-test-3.4.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
