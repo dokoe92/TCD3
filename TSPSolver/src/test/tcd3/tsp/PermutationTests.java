@@ -75,8 +75,26 @@ class PermutationTests {
     @Test
     void createRandomWhenLengthIsValidReturnsRandomPermutation() {
         TSPSolver.random = new RandomStub<>(List.of(3, 1, 0, 1));
-        int[] expected = new int[]{3, 2, 1, 4, 0};
+        int[] expected = new int[] {3, 2, 1, 4, 0};
         Permutation sut = Permutation.createRandom(5);
         assertArrayEquals(expected, sut.getValues());
+    }
+
+    @ParameterizedTest(name = "length = {0}")
+    @DisplayName("Permutation.createRandom when length <= 1 throws Exception")
+    @ValueSource(ints = {0, -1})
+    void createRandomWhenLengthIsInvalidThrowsException(int invalidLength) {
+        assertThrows(IllegalArgumentException.class, () -> Permutation.createRandom(invalidLength));
+    }
+
+    @ParameterizedTest(name = "length = {0}")
+    @DisplayName("Permutation.createRandom when length <= 1 throws Exception")
+    @CsvSource({
+            "3, '[0, 1, 2]'",
+
+    })
+    void toStringContainsAllValues(int length, String expected) {
+        Permutation sut = new Permutation(length);
+        assertEquals(expected, sut.toString());
     }
 }
