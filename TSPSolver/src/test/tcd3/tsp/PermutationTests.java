@@ -83,7 +83,7 @@ class PermutationTests {
     @ParameterizedTest(name = "length = {0}")
     @DisplayName("Permutation.createRandom when length <= 1 throws Exception")
     @ValueSource(ints = {0, -1})
-    void createRandomWhenLengthIsInvalidThrowsException(int invalidLength) {
+    void createRandomWhenLengthIsInvalidThrowException(int invalidLength) {
         assertThrows(IllegalArgumentException.class, () -> Permutation.createRandom(invalidLength));
     }
 
